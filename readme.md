@@ -16,7 +16,7 @@ If you want to edit blog pages in a [web browser](https://github.com/annaesvenss
 
 ## How to customise a blog
 
-You can customise the appearance of your website with HTML and CSS. The HTML for the  blog start page can be customised in file `system/layouts/blog-start.html`, the CSS can be customised in the current theme. [Learn more about HTML and CSS](https://datenstrom.se/yellow/help/how-to-customise-html-and-css).
+You can customise the appearance of your website with HTML and CSS. The HTML for the  blog start page can be customised in file `system/layouts/blog-start.html`, the CSS can be customised in the current theme. [Learn more about HTML and CSS](https://github.com/annaesvensson/yellow-core#how-to-customise-html-and-css).
 
 ## How to show blog information
 
@@ -41,7 +41,7 @@ Content file for blog:
     ---
     Title: Blog example page
     Published: 2020-04-07
-    Author: Datenstrom
+    Author: Anna Svensson
     Layout: blog
     Tag: Example
     ---
@@ -58,7 +58,7 @@ Content file for blog, with page break:
     ---
     Title: Fika is good for you
     Published: 2020-06-01
-    Author: Datenstrom
+    Author: Anna Svensson
     Layout: blog
     Tag: Example, Coffee
     ---
@@ -99,7 +99,7 @@ Making links to blog:
 
     [See all pages](/blog/)
     [See pages of 2020](/blog/published:2020/)
-    [See pages by Datenstrom](/blog/author:datenstrom/)
+    [See pages by Anna Svensson](/blog/author:anna-svensson/)
     [See pages about coffee](/blog/tag:coffee/)
     [See blog example page](/blog/blog-example-page)
 

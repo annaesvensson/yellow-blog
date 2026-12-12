@@ -16,7 +16,7 @@ Om du vill redigera bloggsidor i en [webbläsare](https://github.com/annaesvenss
 
 ## Hur man anpassar en blogg
 
-Du kan anpassa utseendet på din webbplats med HTML och CSS. HTML för bloggstartsidan kan anpassas i filen `system/layouts/blog-start.html`, CSS kan anpassas i det aktuella temat. [Läs mer om HTML och CSS](https://datenstrom.se/sv/yellow/help/how-to-customise-html-and-css).
+Du kan anpassa utseendet på din webbplats med HTML och CSS. HTML för bloggstartsidan kan anpassas i filen `system/layouts/blog-start.html`, CSS kan anpassas i det aktuella temat. [Läs mer om HTML och CSS](https://github.com/annaesvensson/yellow-core/tree/main/readme-sv.md#hur-man-anpassar-html-och-css).
 
 ## Hur man visar blogginformation
 
@@ -41,7 +41,7 @@ Innehållsfil för bloggen:
     ---
     Title: Blogg exempelsida
     Published: 2020-04-07
-    Author: Datenstrom
+    Author: Anna Svensson
     Layout: blog
     Tag: Exempel
     ---
@@ -58,7 +58,7 @@ Innehållsfil för bloggen, med sidbrytning:
     ---
     Title: Fika är bra för dig
     Published: 2020-06-01
-    Author: Datenstrom
+    Author: Anna Svensson
     Layout: blog
     Tag: Exempel, Kaffe
     ---
@@ -99,7 +99,7 @@ Skapa länkar till bloggen:
 
     [Se alla sidor](/blog/)
     [Se sidor för 2020](/blog/published:2020/)
-    [Se sidor av Datenstrom](/blog/author:datenstrom/)
+    [Se sidor av Anna Svensson](/blog/author:anna-svensson/)
     [Se sidor om kaffe](/blog/tag:kaffe/)
     [Se blog exempelsida](/blog/blog-exempelsida)
 

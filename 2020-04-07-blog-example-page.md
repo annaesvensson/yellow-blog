@@ -1,7 +1,7 @@
 ---
 Title: Blog example page
 Published: 2020-04-07
-Author: Datenstrom
+Author: Anna Svensson
 Layout: blog
 Tag: Example
 ---

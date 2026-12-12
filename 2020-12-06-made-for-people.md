@@ -1,7 +1,7 @@
 ---
 Title: Made for people
 Published: 2020-12-06
-Author: Datenstrom
+Author: Anna Svensson
 Layout: blog
 Tag: Example
 ---
