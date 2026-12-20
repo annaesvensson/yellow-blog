@@ -142,6 +142,6 @@ The following settings can be configured in file `system/extensions/yellow-syste
 
 <a id="settings-files"></a>The following files can be customised:
 
-`content/shared/page-new-blog.md` = content file for new blog page  
+`content/shared/page-new-blog.md` = content file for new blog page in a [web browser](https://github.com/annaesvensson/yellow-edit)  
 `system/layouts/blog-start.html` = layout file for blog start page  
 `system/layouts/blog.html` = layout file for individual blog page  

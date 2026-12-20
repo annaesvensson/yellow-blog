@@ -142,6 +142,6 @@ Följande inställningar kan konfigureras i filen `system/extensions/yellow-syst
 
 <a id="inställningar-files"></a>Följande filer kan anpassas:
 
-`content/shared/page-new-blog.md` = innehållsfil för ny bloggsida  
+`content/shared/page-new-blog.md` = innehållsfil för ny bloggsida i [webbläsaren](https://github.com/annaesvensson/yellow-edit/tree/main/readme-sv.md)  
 `system/layouts/blog-start.html` = layoutfil för bloggstartsida  
 `system/layouts/blog.html` = layoutfil för enskild bloggsida  

@@ -142,6 +142,6 @@ Die folgenden Einstellungen können in der Datei `system/extensions/yellow-syste
 
 <a id="einstellungen-files"></a>Die folgenden Dateien können angepasst werden:
 
-`content/shared/page-new-blog.md` = Inhaltsdatei für neue Blogseite  
+`content/shared/page-new-blog.md` = Inhaltsdatei für neue Blogseite  im [Webbrowser](https://github.com/annaesvensson/yellow-edit/tree/main/readme-de.md)  
 `system/layouts/blog-start.html` = Layoutdatei für die Blogstartseite  
 `system/layouts/blog.html` = Layoutdatei für individuelle Blogseite  
