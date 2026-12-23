@@ -103,17 +103,17 @@ Making links to blog:
     [See pages about coffee](/blog/tag:coffee/)
     [See blog example page](/blog/blog-example-page)
 
-Configuring blog address in the settings, URL is automatically detected:
+Configuring blog address in the system settings, URL is automatically detected:
 
     BlogStartLocation: auto
     BlogNewLocation: @title
 
-Configuring blog address in the settings, URL with publishing date:
+Configuring blog address in the system settings, URL with publishing date:
 
     BlogStartLocation: /blog/
     BlogNewLocation: /blog/@date/@title
 
-Configuring blog address in the settings, URL with subfolder for each year:
+Configuring blog address in the system settings, URL with subfolder for each year:
 
     BlogStartLocation: /blog/
     BlogNewLocation: /blog/@year/@title

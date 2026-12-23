@@ -103,17 +103,17 @@ Links zum Blog erstellen:
     [Siehe Seiten über Kaffee](/blog/tag:kaffee/)
     [Siehe Blog-Beispielseite](/blog/blog-beispielseite)
 
-Blogadresse in den Einstellungen festlegen, URL wird automatisch erkannt:
+Blogadresse in den Systemeinstellungen festlegen, URL wird automatisch erkannt:
 
     BlogStartLocation: auto
     BlogNewLocation: @title
 
-Blogadresse in den Einstellungen festlegen, URL mit Veröffentlichungsdatum:
+Blogadresse in den Systemeinstellungen festlegen, URL mit Veröffentlichungsdatum:
 
     BlogStartLocation: /blog/
     BlogNewLocation: /blog/@date/@title
 
-Blogadresse in den Einstellungen festlegen, URL mit Unterverzeichnis für jedes Jahr:
+Blogadresse in den Systemeinstellungen festlegen, URL mit Unterverzeichnis für jedes Jahr:
 
     BlogStartLocation: /blog/
     BlogNewLocation: /blog/@year/@title

@@ -103,17 +103,17 @@ Skapa länkar till bloggen:
     [Se sidor om kaffe](/blog/tag:kaffe/)
     [Se blog exempelsida](/blog/blog-exempelsida)
 
-Konfigurera bloggaddres i inställningar, URL identifieras automatiskt:
+Konfigurera bloggaddres i systeminställningar, URL identifieras automatiskt:
 
     BlogStartLocation: auto
     BlogNewLocation: @title
 
-Konfigurera bloggaddres i inställningar, URL med publiceringsdatum:
+Konfigurera bloggaddres i systeminställningar, URL med publiceringsdatum:
 
     BlogStartLocation: /blog/
     BlogNewLocation: /blog/@date/@title
 
-Konfigurera bloggaddres i inställningar, URL med undermapp för varje år:
+Konfigurera bloggaddres i systeminställningar, URL med undermapp för varje år:
 
     BlogStartLocation: /blog/
     BlogNewLocation: /blog/@year/@title
