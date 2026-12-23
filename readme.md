@@ -12,7 +12,7 @@ Blog for your website. Extension for Yellow. Developed by Anna Svensson.
 
 The blog is available on your website as `http://website/blog/`. To create a new blog page, add a new file to the blog folder. Set `Published` and other [page settings](https://github.com/annaesvensson/yellow-core#settings-page) at the top of a page. Dates should be written in the format YYYY-MM-DD. The publishing date will be used to sort blog pages. Use `Tag` to group similar pages together. You can use `[--more--]` to add a page break at the desired spot.
 
-If you want to edit blog pages in a [web browser](https://github.com/annaesvensson/yellow-edit), you can do this on your website at `http://website/edit/blog/`. If you want to edit blog pages in a [text editor](https://github.com/annaesvensson/yellow-core), have a look inside your `content/3-blog` folder. Here are some tips. At the top of a page you can change `Title` and other [page settings](https://github.com/annaesvensson/yellow-core#settings-page). Below you can change text and images. [Learn more about text formatting](https://github.com/annaesvensson/yellow-markdown).
+If you want to edit blog pages in a [web browser](https://github.com/annaesvensson/yellow-edit), you can do this on your website at `http://website/edit/blog/`. If you want to edit blog pages in a [text editor](https://github.com/annaesvensson/yellow-core), take a look inside your `content/3-blog` folder. Here are some tips. At the top of a page you can change `Title` and other [page settings](https://github.com/annaesvensson/yellow-core#settings-page). Below you can change text and images. [Learn more about text formatting](https://github.com/annaesvensson/yellow-markdown).
 
 ## How to customise a blog
 
